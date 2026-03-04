@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Arena 2D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cyberpunk Arena</h1>
+    </header>
+    <main>
+        <section id="menu">
+            <button id="startBtn">Start</button>
+            <button id="instructionsBtn">Instrucțiuni</button>
+            <div id="instructions" style="display:none;">
+                <p>Folosește tastele WASD sau săgețile pentru a controla personajul.<br>Elimină inamicii, evită coliziunile și colectează power-up-uri!</p>
+            </div>
+        </section>
+        <button id="restartBtn" style="display:none;">Restart</button>
+        <section id="gameUI" style="display:none;">
+            <div id="score">Scor: 0</div>
+            <div id="timer">Timp: 0s</div>
+            <div id="hpBarContainer">
+                <div id="hpBar"></div>
+            </div>
+            <div id="fps">FPS: 0</div>
+        </section>
+        <canvas id="gameCanvas"></canvas>
+    </main>
+    <footer>
+        <span>&copy; 2026 Cyberpunk Arena</span>
+    </footer>
+    <script src="game.js"></script>
+</body>
+</html>
